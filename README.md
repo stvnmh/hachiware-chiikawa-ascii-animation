@@ -18,7 +18,7 @@ ASCII made w python
 4. Run the animation:
 
    ```powershell
-   py outputs/make_ascii_animation.py
+   py outputs/ascii_animation.py
    ```
 
 The animation opens in a popup window. The GIF is saved to `outputs/hachiware_chiikawa_ascii.gif`.
