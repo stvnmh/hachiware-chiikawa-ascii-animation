@@ -2,8 +2,7 @@
 &lt;3
 # Hachiware & Chiikawa ASCII Animation
 
-Terminal-style ASCII animation with Hachiware, Chiikawa, and a flower bouquet. Made with Python and colored ASCII characters.
-
+ASCII made w python
 ![Hachiware gives Chiikawa a bouquet](outputs/hachiware_chiikawa_ascii.gif)
 
 ## Run it
