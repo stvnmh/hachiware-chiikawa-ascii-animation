@@ -7,7 +7,7 @@ ASCII made w python
 
 ## Run it
 
-1. Install [Python](https://www.python.org/downloads/) if you don’t already have it.
+1. Install [Python](https://www.python.org/downloads/) 
 2. Open PowerShell in the project folder—the folder containing `outputs`.
 3. Install the required library:
 
