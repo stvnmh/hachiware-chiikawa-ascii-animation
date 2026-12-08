@@ -387,7 +387,6 @@ def frame(i):
         if ph<.48:
             x=20+(k*19)%160; y=16+(k*13)%45-round(2*math.sin(math.tau*ph))
             put(d,x,y,['.', '~', '+', '*'][k%4],C['pink'] if k%3==0 else C['yellow'])
-    put(d,91,75,'i love you bubby <3',C['pink'],True)
     return im
 
 
