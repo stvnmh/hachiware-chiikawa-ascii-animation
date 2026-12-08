@@ -7,8 +7,18 @@ ASCII made w python
 
 ## Run it
 
-Install Pillow, then run:
+1. Install [Python](https://www.python.org/downloads/) if you don’t already have it.
+2. Open PowerShell in the project folder—the folder containing `outputs`.
+3. Install the required library:
 
-```powershell
-py -m pip install -r outputs/requirements.txt
-py outputs/make_ascii_animation.py
+   ```powershell
+   py -m pip install -r outputs/requirements.txt
+   ```
+
+4. Run the animation:
+
+   ```powershell
+   py outputs/make_ascii_animation.py
+   ```
+
+The animation opens in a popup window. The GIF is saved to `outputs/hachiware_chiikawa_ascii.gif`.
